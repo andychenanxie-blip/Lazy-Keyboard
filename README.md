@@ -5,6 +5,8 @@
 <img width="1651" height="1371" alt="Screenshot 2026-12-17 at 4 37 49 PM" src="https://github.com/user-attachments/assets/8cd7037f-b803-4be0-986b-d9982084f4fd" />
 # Lazy-Keyboard
 case: https://cad.onshape.com/documents/7a0ad077383be71a4b7c5569/w/41c8ab7dda1fb32458060031/e/5793c29690c1579bb669841c?resourceType=resourceuserowner&nodeId=6aaf03dc7ae08eccbf921599&renderMode=0&uiState=6b27177217ff177ba8dd095d
+NOTE:
+The PCB is in USD, but I converted it to CAD for the BOM
 A hackpad for Hack Club's Fabricate. 
 Features hotkeys for copy, paste, cut, undo, and redo.
 No generative AI was used in the making of this
